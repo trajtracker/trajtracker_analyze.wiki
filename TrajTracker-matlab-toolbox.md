@@ -3,3 +3,9 @@ To install the toolbox:
 * Add the following directories to your matlab path: `<base>`, `<base>/util`, and `<base>/tthelp`
 
 To get started, type "help tt" in matlab.
+
+The toolbox is Licensed under the Academic Free License version 3.0 (http://opensource.org/licenses/AFL-3.0)
+Copyright (c) 2016 Dror Dotan
+THIS TOOLBOX IS PROVIDED AS-IS, WITH ABSOLUTELY NO WARRANTY.
+
+If you find any bugs, please let us know at dror.dotan@gmail.com
