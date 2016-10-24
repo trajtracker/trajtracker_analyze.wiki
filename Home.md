@@ -1,4 +1,4 @@
-#** TrajTracker - behavioural experiments using finger trajectory tracking**
+## TrajTracker - behavioural experiments using finger trajectory tracking
 
 TrajTracker includes:
 * A tablet-based [[app]] to run experiments
