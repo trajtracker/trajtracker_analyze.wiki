@@ -4,8 +4,6 @@ To install the toolbox:
 
 To get started, type "help tt" in matlab.
 
-The toolbox is Licensed under the Academic Free License version 3.0 (http://opensource.org/licenses/AFL-3.0)
-Copyright (c) 2016 Dror Dotan
-THIS TOOLBOX IS PROVIDED AS-IS, WITH ABSOLUTELY NO WARRANTY.
+THIS TOOLBOX IS PROVIDED AS-IS, WITH ABSOLUTELY NO WARRANTY. It is Licensed under the Academic Free License version 3.0 (http://opensource.org/licenses/AFL-3.0). Copyright (c) 2016 Dror Dotan
 
 If you find any bugs, please let us know at dror.dotan@gmail.com
