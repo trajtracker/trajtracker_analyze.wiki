@@ -6,4 +6,4 @@ To get started, type "help tt" in matlab.
 
 THIS TOOLBOX IS PROVIDED AS-IS, WITH ABSOLUTELY NO WARRANTY. It is Licensed under the Academic Free License version 3.0 (http://opensource.org/licenses/AFL-3.0). Copyright (c) 2016 Dror Dotan
 
-If you find any bugs, please let us know at dror.dotan@gmail.com
+If you find any bugs, please let us know via the [github interface](https://github.com/droralef/trajtracker/issues)
