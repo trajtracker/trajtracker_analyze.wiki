@@ -2,4 +2,4 @@
 
 TrajTracker includes:
 * A tablet-based [[app]] to run experiments
-* A [[matlab toolbox]] for analysing the results
+* A [[TrajTracker matlab toolbox|matlab toolbox]] for analysing the results
