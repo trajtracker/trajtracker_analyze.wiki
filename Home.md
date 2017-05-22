@@ -1,4 +1,4 @@
-### TrajTracker: behavioural experiments using finger trajectory tracking
+### [TrajTracker](http://trajtracker.com): behavioural experiments using finger trajectory tracking
 
 TrajTracker includes:
 * A tablet-based app to run experiments - in [this github repository](https://github.com/trajtracker/trajtracker/wiki). This app is currently under development, so it's an alpha version.
